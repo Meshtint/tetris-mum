@@ -1,0 +1,44 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>给妈妈的中文俄罗斯方块</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>简体中文 · 俄罗斯方块</h1>
+    <div id="msg" class="msg" aria-live="polite"></div>
+
+    <div class="game">
+      <canvas id="board" width="280" height="560"></canvas>
+      <aside class="panel">
+        <div class="stats">
+          <div><span>分数</span><b id="score">0</b></div>
+          <div><span>行数</span><b id="lines">0</b></div>
+          <div><span>等级</span><b id="level">1</b></div>
+        </div>
+        <div class="next">
+          <h2>下一个方块</h2>
+          <canvas id="next" width="168" height="168"></canvas>
+        </div>
+        <button id="reset" class="primary">重新开始</button>
+      </aside>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="left">左</button>
+      <button class="btn" id="right">右</button>
+      <button class="btn" id="rotate">旋转</button>
+      <button class="btn" id="down">下落</button>
+      <button class="btn" id="pause">暂停</button>
+    </div>
+
+    <p class="hint">键盘也可用：← → ↓ 旋转↑ 空格速降 · P 暂停</p>
+  </main>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
